@@ -1,0 +1,11 @@
+import React, { useState } from "react";
+import Products from "./Products";
+
+export default function App() {
+  var [a, b] = useState(69);
+  return (
+    <div className="w-full h-screen bg-zinc-900 text-white p-5">
+      <Products age="25" data={{age: 26, name: "Krishna"}}/>
+    </div>
+  );
+}
