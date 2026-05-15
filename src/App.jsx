@@ -6,6 +6,7 @@ export default function App() {
   return (
     <div className="w-full h-screen bg-zinc-900 text-white p-5">
       <Products age="25" data={{age: 26, name: "Krishna"}}/>
+      <Products age="30" data={{age: 32, name: "Rajesh"}}/>
     </div>
   );
 }
